@@ -1,6 +1,6 @@
 # Install VeoWork Timesheets in GitHub Copilot
 
-The VeoWork Timesheets plugin bundles the MCP connection and both skills. Use a local Copilot session and an Azure DevOps Services organization with VeoWork Timesheets access.
+The VeoWork Timesheets plugin bundles the MCP connection and all three skills. Use a local Copilot session and an Azure DevOps Services organization with VeoWork Timesheets access.
 
 ## VS Code
 
