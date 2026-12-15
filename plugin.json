@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "veowork-timesheets",
-  "version": "2026.11.231",
+  "version": "2026.12.151",
   "description": "Log time, review timesheets, manage approvals, and export Excel reports through VeoWork Timesheets.",
   "author": {
     "name": "Drudewerk UG (haftungsbeschränkt)"
