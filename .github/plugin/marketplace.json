@@ -6,7 +6,7 @@
   "plugins": [
     {
       "name": "veowork-timesheets",
-      "description": "Log time, review timesheets, and manage approvals through VeoWork Timesheets.",
+      "description": "Log time, review timesheets, manage approvals, and export Excel reports through VeoWork Timesheets.",
       "source": "./"
     }
   ]

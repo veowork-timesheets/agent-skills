@@ -6,11 +6,12 @@ These skills use VeoWork’s Model Context Protocol (MCP) server. Your AI assist
 
 - [Log time](skills/veowork-log-time/SKILL.md) helps you find the work items you were active on and fill gaps in your timesheet while preserving the time you already logged.
 - [Timesheet approvals](skills/veowork-timesheet-approvals/SKILL.md) helps you review and submit your own timesheets or withdraw a submission. Approval managers can flag entries that need follow-up, approve submissions, or reopen timesheets.
+- [Reports](skills/veowork-reports/SKILL.md) helps you export worklogs to Excel, analyze a workbook, or find a previous export.
 
 ## Choose your setup
 
 - For **Codex**, **Claude Code**, or a manual setup, [install the skills](#install-the-skills) and [connect to VeoWork](#connect-to-veowork).
-- For **GitHub Copilot**, [install the VeoWork Timesheets plugin](docs/github-copilot.md) to get both skills and the MCP connection in VS Code, the CLI, or the desktop app.
+- For **GitHub Copilot**, [install the VeoWork Timesheets plugin](docs/github-copilot.md) to get all three skills and the MCP connection in VS Code, the CLI, or the desktop app.
 
 ## Install the skills
 
@@ -48,7 +49,7 @@ gh skill install veowork-timesheets/agent-skills --all --agent github-copilot --
 
 ### Manual installation
 
-Download the source archive for the latest release from the [release page](https://github.com/veowork-timesheets/agent-skills/releases). Copy both complete folders from `skills/` into your client's personal skills directory. Keep the reference files and license notices with their skill folders.
+Download the source archive for the latest release from the [release page](https://github.com/veowork-timesheets/agent-skills/releases). Copy all three complete folders from `skills/` into your client's personal skills directory. Keep the reference files and license notices with their skill folders.
 
 | Client                    | Directory            |
 | ------------------------- | -------------------- |
@@ -85,6 +86,7 @@ See the client guides for [Codex MCP setup](https://learn.chatgpt.com/docs/exten
 - “I worked eight hours yesterday. Find my active work items and help fill the gaps in my timesheet. Keep the time I already logged.”
 - “Review my timesheet for last week.”
 - “Review last week’s timesheets sent to me for approval and flag any entries I should follow up on.”
+- “Export last month’s worklogs to Excel and give me the download link.”
 
 Watch the [VeoWork demos for time entry and timesheet review](https://veowork.io/#ai-workflows).
 
